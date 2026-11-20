@@ -1,7 +1,7 @@
 import { NextRequest } from 'next/server'
 
 const OPENROUTER_API_URL = 'https://openrouter.ai/api/v1/chat/completions'
-const MODEL = 'google/gemini-2.0-flash-001'
+const MODEL = 'google/gemini-3-flash-preview'
 
 interface RequestBody {
   personaName: string
